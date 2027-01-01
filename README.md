@@ -26,7 +26,23 @@ LLM을 판정에서 제외한 대출 상담 데모
 
 - Python 풀이 기록
 
+## Experience
+
+- **SK AX SKALA 4기** (SK AI Leader Academy) · 2026.07 ~ 2026.12
+- **사이트닷** 기업부설연구소 과장 · 2023.02 ~ 2026.03
+  - 조경 설계, 복합개발·공모 제안서 PM, 설계 업무 자동화
+- **동심원조경기술사사무소** 기업부설연구소 대리 · 2020.09 ~ 2023.01
+  - 조경계획·설계, 인허가 대응, 협력사 조율
+
 ## Education
 
-- SK AX SKALA
-- 서울시립대학교 조경학과 — 졸업작품: [공원 리뷰 빅데이터 분석](https://github.com/Gwangdev/Comparative-analysis-of-user-preference-factors-in-parks-using-big-data)
+- 서울시립대학교 조경학과 학사 (2018.03 ~ 2020.08) — 졸업작품: [공원 리뷰 빅데이터 분석](https://github.com/Gwangdev/Comparative-analysis-of-user-preference-factors-in-parks-using-big-data)
+
+## Certificates
+
+- 조경기사 (2019.05)
+- TOEIC Speaking Intermediate High (2026.05)
+
+## Contact
+
+- Email: gwangfilm@gmail.com
