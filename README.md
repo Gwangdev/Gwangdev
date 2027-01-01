@@ -1,6 +1,6 @@
 # GSik | Backend Developer
 
-> 기계자동차 -> 조경 -> IT<br>
+> 기계자동차 -> 조경 -> IT 3단 변신 개발자<br>
 > 궁금한게 많고 문제 푸는걸 즐깁니다.
 
 ## Skills
